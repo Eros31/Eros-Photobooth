@@ -23,7 +23,7 @@
     "4r_2": { label: "4R (6×4in / 4×6in) • 2 Photos", type: "4r", shots: 2, cols: "cols-2" },
     "4r_3": { label: "4R (6×4in / 4×6in) • 3 Photos", type: "4r", shots: 3, cols: "layout-4r-3" },
     "4r_4": { label: "4R (6×4in / 4×6in) • 4 Photos", type: "4r", shots: 4, cols: "cols-2" },
-    "polaroid": { label: "Polaroid (3.5×4.2in) • 1 Shot (2 Copies)", type: "polaroid", shots: 1, cols: "cols-1" },
+    "polaroid": { label: "Polaroid (3.5×4.2in) • 2 Shots (1 Copy)", type: "polaroid", shots: 2, cols: "cols-1" },
     "strip2_3": { label: "2×6in Strip • 3 Photos (Twin Strips)", type: "strip", shots: 3, cols: "cols-1" },
     "strip2_4": { label: "2×6in Strip • 4 Photos (Twin Strips)", type: "strip", shots: 4, cols: "cols-1" },
     "strip2_2": { label: "2×6in Strip • 2 Photos (Twin Strips)", type: "strip", shots: 2, cols: "cols-1" },
@@ -31,14 +31,14 @@
     "strip2_2_ded": { label: "2×6in Strip • 2 Photos + Dedication", type: "strip", shots: 2, cols: "cols-1", forceDedication: true }
   };
 
-  const GALLERY_ITEMS = [
+  /** const GALLERY_ITEMS = [
     { cat: "Weddings", title: "Vineyard Arch & Pampas", caption: "4R Rustic Border • Claire & Julian", bg: "#6f4e37" },
     { cat: "Weddings", title: "Candlelit First Dance", caption: "2×6 Twin Strips • Classic Serif", bg: "#4a3525" },
     { cat: "Garden Parties", title: "Conservatory Linen Set", caption: "Polaroid Keepsake • Camille’s 30th", bg: "#5e6b52" },
     { cat: "Garden Parties", title: "Afternoon Tea & Brass", caption: "4R Three-Shot Collage • Sage Edition", bg: "#7d6b4f" },
     { cat: "Birthdays", title: "Vinyl & Edison Loft", caption: "2×6 Strip + Dedication • Lucas’s 50th", bg: "#9e472a" },
     { cat: "Birthdays", title: "Golden Hour Toast", caption: "Polaroid Double Copy • Warm Parchment", bg: "#8d623b" }
-  ];
+  ]; **/
 
   const customizerState = {
     layout: "4r_1",
